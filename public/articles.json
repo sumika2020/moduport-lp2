@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 785,
+    "total_articles": 786,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -22,6 +22,15 @@
       "id": 1121,
       "title": "【2026年11月30日】輸入実務に関連する7件の情報更新｜海運市況・廃棄物処理・NACCS規程改訂・JETRO通商動向",
       "note_url": "https://note.com/prime_ixia2156/n/n63efdcdb44ee?sub_rt=share_pb",
+      "created_at": "2026-12-01",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-01",
+      "category": "その他"
+    },
+    {
+      "id": 1120,
+      "title": "【2026年12月】植物防疫法改正で台湾マンゴウ・ベトナムポメロ輸入解禁へ｜パブリックコメント募集中と関税実務の注意点",
+      "note_url": "https://note.com/prime_ixia2156/n/n33d4380c651b?sub_rt=share_pb",
       "created_at": "2026-12-01",
       "period_start": "2026-11-30",
       "period_end": "2026-12-01",
