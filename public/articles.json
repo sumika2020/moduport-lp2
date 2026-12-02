@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 793,
+    "total_articles": 794,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -33,6 +33,15 @@
       "note_url": "https://note.com/prime_ixia2156/n/n73770e538b35?sub_rt=share_pb",
       "created_at": "2026-12-03",
       "period_start": "2026-12-03",
+      "period_end": "2026-12-03",
+      "category": "その他"
+    },
+    {
+      "id": 1131,
+      "title": "【2026年12月】溶融亜鉛めっき鋼帯・鋼板の不当廉売関税が恒久化｜ビスフェノールA・水酸化カリウムも新規課税開始",
+      "note_url": "https://note.com/prime_ixia2156/n/n62bbc09aff42?sub_rt=share_pb",
+      "created_at": "2026-12-03",
+      "period_start": "2026-12-02",
       "period_end": "2026-12-03",
       "category": "その他"
     },
