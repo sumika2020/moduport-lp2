@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 787,
+    "total_articles": 788,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -18,6 +18,15 @@
     ]
   },
   "articles": [
+    {
+      "id": 1125,
+      "title": "【2026年12月1日】農水省「JEXS」輸出証明書システム稼働｜輸入実務で確認すべき相手国の申請手続き変更",
+      "note_url": "https://note.com/prime_ixia2156/n/n51c88512afcd?sub_rt=share_pb",
+      "created_at": "2026-12-02",
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-01",
+      "category": "その他"
+    },
     {
       "id": 1121,
       "title": "【2026年11月30日】輸入実務に関連する7件の情報更新｜海運市況・廃棄物処理・NACCS規程改訂・JETRO通商動向",
