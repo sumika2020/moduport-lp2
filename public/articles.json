@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 798,
+    "total_articles": 799,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -76,6 +76,15 @@
       "id": 1127,
       "title": "【2026年12月3日】日本のEPA関税表が一括更新｜スイス・フィリピン・アセアン・ブルネイ他9協定の適用開始日が延期",
       "note_url": "https://note.com/prime_ixia2156/n/nb0531990a481?sub_rt=share_pb",
+      "created_at": "2026-12-03",
+      "period_start": "2026-12-03",
+      "period_end": "2026-12-03",
+      "category": "その他"
+    },
+    {
+      "id": 1126,
+      "title": "【2026年12月3日】RCEP・日米・日欧・日英など主要EPA関税表が一斉改訂｜適用開始日が2026年4月から12月に延期",
+      "note_url": "https://note.com/prime_ixia2156/n/n85e1da66932e?sub_rt=share_pb",
       "created_at": "2026-12-03",
       "period_start": "2026-12-03",
       "period_end": "2026-12-03",
