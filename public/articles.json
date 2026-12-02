@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 792,
+    "total_articles": 793,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -24,6 +24,15 @@
       "note_url": "https://note.com/prime_ixia2156/n/n0946bf4a13ae?sub_rt=share_pb",
       "created_at": "2026-12-03",
       "period_start": "2026-12-02",
+      "period_end": "2026-12-03",
+      "category": "その他"
+    },
+    {
+      "id": 1132,
+      "title": "消費者庁の国内調達公告3件を検知｜輸入実務への直接的な影響なし（2026年12月）",
+      "note_url": "https://note.com/prime_ixia2156/n/n73770e538b35?sub_rt=share_pb",
+      "created_at": "2026-12-03",
+      "period_start": "2026-12-03",
       "period_end": "2026-12-03",
       "category": "その他"
     },
