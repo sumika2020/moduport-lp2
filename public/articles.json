@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 796,
+    "total_articles": 797,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -61,6 +61,15 @@
       "created_at": "2026-12-03",
       "period_start": "2026-12-02",
       "period_end": "2026-12-02",
+      "category": "その他"
+    },
+    {
+      "id": 1128,
+      "title": "【2026年12月】不当廉売関税の制度改正｜溶融亜鉛めっき鋼板・ステンレス鋼材・ビスフェノールＡの新規還付手続と暫定から恒久措置への切り替え",
+      "note_url": "https://note.com/prime_ixia2156/n/ndce586cdbaab?sub_rt=share_pb",
+      "created_at": "2026-12-03",
+      "period_start": "2026-12-02",
+      "period_end": "2026-12-03",
       "category": "その他"
     },
     {
