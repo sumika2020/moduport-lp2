@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 804,
+    "total_articles": 805,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -58,6 +58,15 @@
       "id": 1135,
       "title": "【2026年12月】食品輸入時の日本語表示義務が厳格化｜原産地・アレルゲン・添加物表示の実務チェックリスト",
       "note_url": "https://note.com/prime_ixia2156/n/ne6fe46194bec?sub_rt=share_pb",
+      "created_at": "2026-12-04",
+      "period_start": "2026-12-04",
+      "period_end": "2026-12-04",
+      "category": "食品"
+    },
+    {
+      "id": 1134,
+      "title": "【2026年12月】特別用途食品・食品表示基準の更新｜輸入食品の日本語表示義務と新規許可品への対応",
+      "note_url": "https://note.com/prime_ixia2156/n/n2c82a1049a99?sub_rt=share_pb",
       "created_at": "2026-12-04",
       "period_start": "2026-12-04",
       "period_end": "2026-12-04",
