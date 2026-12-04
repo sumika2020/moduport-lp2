@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 801,
+    "total_articles": 802,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -35,6 +35,15 @@
       "period_start": "2026-12-03",
       "period_end": "2026-12-03",
       "category": "環境省"
+    },
+    {
+      "id": 1137,
+      "title": "【2026年12月】米国トランプ政権の追加関税・301条措置が日本輸入に直撃｜232条・301条の税率と対象品目を整理",
+      "note_url": "https://note.com/prime_ixia2156/n/nd7a76e429d68?sub_rt=share_pb",
+      "created_at": "2026-12-04",
+      "period_start": "2026-12-03",
+      "period_end": "2026-12-03",
+      "category": "その他"
     },
     {
       "id": 1133,
