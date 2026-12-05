@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 807,
+    "total_articles": 808,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -35,6 +35,15 @@
       "period_start": "2026-12-04",
       "period_end": "2026-12-04",
       "category": "税関"
+    },
+    {
+      "id": 1140,
+      "title": "【2026年12月】のり製品輸入割当制度の令和8年度新数量決定｜パブコメ締切1月4日・輸入事業者の意見提出が最後の機会",
+      "note_url": "https://note.com/prime_ixia2156/n/ndcf050c1d856?sub_rt=share_pb",
+      "created_at": "2026-12-05",
+      "period_start": "2026-12-04",
+      "period_end": "2026-12-05",
+      "category": "その他"
     },
     {
       "id": 1139,
