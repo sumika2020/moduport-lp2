@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 817,
+    "total_articles": 818,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -26,6 +26,15 @@
       "period_start": "2026-12-11",
       "period_end": "2026-12-12",
       "category": "食品"
+    },
+    {
+      "id": 1152,
+      "title": "【2026年12月】EPA原産地証明書パブコメ受付終了｜外為法FDI届出様式46種類に統一される実務変更",
+      "note_url": "https://note.com/prime_ixia2156/n/ndd9c218944af?sub_rt=share_pb",
+      "created_at": "2026-12-12",
+      "period_start": "2026-12-11",
+      "period_end": "2026-12-12",
+      "category": "その他"
     },
     {
       "id": 1151,
