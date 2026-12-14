@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 821,
+    "total_articles": 822,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -18,6 +18,15 @@
     ]
   },
   "articles": [
+    {
+      "id": 1157,
+      "title": "【2026年12月】年末年始通関取扱い変更と密輸取締り強化｜門司・函館税関の開庁時間・検査スケジュール確認",
+      "note_url": "https://note.com/prime_ixia2156/n/n1a13f27e58f7?sub_rt=share_pb",
+      "created_at": "2026-12-15",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-15",
+      "category": "税関"
+    },
     {
       "id": 1156,
       "title": "【2026年12月14日】e-Gov公意見募集ページが大幅再編｜農林水産省の有害微生物リスト案が新規追加、輸入食品検査に関わる実務者は要確認",
