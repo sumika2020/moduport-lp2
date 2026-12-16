@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 822,
+    "total_articles": 823,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -18,6 +18,15 @@
     ]
   },
   "articles": [
+    {
+      "id": 1159,
+      "title": "【2026年12月】e-Gov パブリックコメント・財務省たばこ定価改定・JETRO ビジネス短信の最新情報｜輸入実務への影響確認",
+      "note_url": "https://note.com/prime_ixia2156/n/n4cc34ecb4d6b?sub_rt=share_pb",
+      "created_at": "2026-12-16",
+      "period_start": "2026-12-15",
+      "period_end": "2026-12-16",
+      "category": "財務省"
+    },
     {
       "id": 1157,
       "title": "【2026年12月】年末年始通関取扱い変更と密輸取締り強化｜門司・函館税関の開庁時間・検査スケジュール確認",
