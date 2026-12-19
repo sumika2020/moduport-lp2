@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 828,
+    "total_articles": 829,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -44,6 +44,15 @@
       "period_start": "2026-12-17",
       "period_end": "2026-12-18",
       "category": "食品"
+    },
+    {
+      "id": 1164,
+      "title": "【2026年12月】財務省の国際証券投資統計が更新｜輸入実務者には直接影響なし",
+      "note_url": "https://note.com/prime_ixia2156/n/ne49b7b5ab1f3?sub_rt=share_pb",
+      "created_at": "2026-12-19",
+      "period_start": "2026-12-17",
+      "period_end": "2026-12-17",
+      "category": "財務省"
     },
     {
       "id": 1160,
