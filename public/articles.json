@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 830,
+    "total_articles": 831,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -62,6 +62,15 @@
       "period_start": "2026-12-18",
       "period_end": "2026-12-18",
       "category": "食品"
+    },
+    {
+      "id": 1162,
+      "title": "【2026年12月】関税改正・少額免税制度見直し・とん税改正｜2027年度の輸入実務変更点まとめ",
+      "note_url": "https://note.com/prime_ixia2156/n/n40d66661e3ef?sub_rt=share_pb",
+      "created_at": "2026-12-19",
+      "period_start": "2026-12-18",
+      "period_end": "2026-12-18",
+      "category": "その他"
     },
     {
       "id": 1160,
