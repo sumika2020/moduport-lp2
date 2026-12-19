@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 831,
+    "total_articles": 832,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -67,6 +67,15 @@
       "id": 1162,
       "title": "【2026年12月】関税改正・少額免税制度見直し・とん税改正｜2027年度の輸入実務変更点まとめ",
       "note_url": "https://note.com/prime_ixia2156/n/n40d66661e3ef?sub_rt=share_pb",
+      "created_at": "2026-12-19",
+      "period_start": "2026-12-18",
+      "period_end": "2026-12-18",
+      "category": "その他"
+    },
+    {
+      "id": 1161,
+      "title": "【2027年4月1日】飲食料品消費税率の臨時引き下げ開始｜輸入通関と仕入税額控除の実務変更点",
+      "note_url": "https://note.com/prime_ixia2156/n/n5e53f5725cd7?sub_rt=share_pb",
       "created_at": "2026-12-19",
       "period_start": "2026-12-18",
       "period_end": "2026-12-18",
