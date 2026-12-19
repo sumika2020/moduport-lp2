@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 826,
+    "total_articles": 827,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -26,6 +26,15 @@
       "period_start": "2026-12-17",
       "period_end": "2026-12-18",
       "category": "食品"
+    },
+    {
+      "id": 1166,
+      "title": "【2026年12月】GSP原産地証明書発給機関にタンザニア追加｜輸入通関で確認すべき発給機関リスト更新",
+      "note_url": "https://note.com/prime_ixia2156/n/na30f272cd7db?sub_rt=share_pb",
+      "created_at": "2026-12-19",
+      "period_start": "2026-12-17",
+      "period_end": "2026-12-18",
+      "category": "その他"
     },
     {
       "id": 1160,
