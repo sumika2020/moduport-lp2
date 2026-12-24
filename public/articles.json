@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 841,
+    "total_articles": 842,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -25,6 +25,15 @@
       "created_at": "2026-12-24",
       "period_start": "2026-12-23",
       "period_end": "2026-12-24",
+      "category": "食品"
+    },
+    {
+      "id": 1179,
+      "title": "【2026年12月】厚労省 輸入食品監視ページ更新｜機能性表示食品の健康被害対応小委員会開催と検疫強化の実務影響",
+      "note_url": "https://note.com/prime_ixia2156/n/n969ebf28bc77?sub_rt=share_pb",
+      "created_at": "2026-12-24",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-23",
       "category": "食品"
     },
     {
