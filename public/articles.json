@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 852,
+    "total_articles": 853,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -61,6 +61,15 @@
       "created_at": "2026-12-26",
       "period_start": "2026-12-25",
       "period_end": "2026-12-25",
+      "category": "その他"
+    },
+    {
+      "id": 1183,
+      "title": "【2026年12月】飲食料品消費税率引下げ・防衛装備国産化・重要鉱物サプライチェーン強靱化｜2027年度予算案で輸入実務が変わる10の施策",
+      "note_url": "https://note.com/prime_ixia2156/n/n7300c16d0b22?sub_rt=share_pb",
+      "created_at": "2026-12-26",
+      "period_start": "2026-12-25",
+      "period_end": "2026-12-26",
       "category": "その他"
     },
     {
