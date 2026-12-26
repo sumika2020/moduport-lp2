@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_articles": 848,
+    "total_articles": 849,
     "watch_targets": 36,
     "ministries_count": 11,
     "ministries": [
@@ -22,6 +22,15 @@
       "id": 1188,
       "title": "【2026年12月25日】熊本地震の食品表示特例終了と消費者庁予算強化｜輸入食品の表示基準と新規制対応の実務ポイント",
       "note_url": "https://note.com/prime_ixia2156/n/nd35d2aef5088?sub_rt=share_pb",
+      "created_at": "2026-12-26",
+      "period_start": "2026-12-25",
+      "period_end": "2026-12-26",
+      "category": "食品"
+    },
+    {
+      "id": 1187,
+      "title": "【2026年12月】厚労省輸入食品監視ページ更新｜冷蔵庫部品自主回収情報と正誤表の追加掲載",
+      "note_url": "https://note.com/prime_ixia2156/n/nded98b148df9?sub_rt=share_pb",
       "created_at": "2026-12-26",
       "period_start": "2026-12-25",
       "period_end": "2026-12-26",
